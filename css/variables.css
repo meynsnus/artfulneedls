@@ -1,0 +1,47 @@
+
+/* Дизайн-специфікація ARTFULNEEDLS */
+:root {
+    --color-bg: #0b0e14;
+    --color-surface: #141a25;
+    --color-header: #ffffff;
+    --color-text: #f7f9ff;
+    --color-dark: #101827;
+    --color-muted: #a9b5c8;
+    --color-accent: #2364db;
+    --color-accent-hover: #174bb2;
+    --color-border: #34425c;
+    --color-focus: #69a7ff;
+    --color-header-bg: #123C8A;
+--color-hero-title: #2464D8;
+--color-link-hover: #B9D4FF;
+--color-white: #FFFFFF;
+
+    --font-title: 'Oswald', sans-serif;
+    --font-body: 'Manrope', sans-serif;
+
+    --step: 5px;
+    --space-1: 10px;
+    --space-2: 15px;
+    --space-3: 20px;
+    --space-4: 30px;
+    --space-5: 40px;
+    --space-6: 60px;
+    --space-7: 80px;
+
+    --font-small: 13px;
+    --font-body-size: 16px;
+    --font-h1: clamp(38px, 6vw, 76px);
+    --font-h2: clamp(26px, 4vw, 40px);
+
+    --radius: 12px;
+    --radius-pill: 40px;
+    --container: 1100px;
+    --content-width: 620px;
+
+    --button-rise: -3px;
+    --anim-distance: 24px;
+    --anim-time: .65s;
+    --transition-time: .25s;
+    --anim-delay: .15s;
+    --anim-delay-long: .3s;
+}
